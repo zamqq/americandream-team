@@ -1,18 +1,24 @@
 {
   "schema_version": 2,
   "team": {
-    "name": "TODO team name",
-    "members": ["TODO member 1"]
+    "name": "american dream",
+    "members": [
+      "Darius Zamcu",
+      "Bogdan-Marius Alexandru"
+    ]
   },
-  "track": "TODO one of: ai-search-optimization | personalized-growth-engines | churn-detection | synthetic-buyer-simulations | plg-automation | multi-agent-orchestration | custom",
-  "problem": "TODO one sentence: who has what GTM problem and what the skill produces",
-  "entry_skill": ".agents/skills/TODO-skill-name/SKILL.md",
+  "track": "custom",
+  "problem": "B2B Sales Development Representatives need accurate legal and tax data of target accounts for compliance and contracting without exposing personal data.",
+  "entry_skill": ".agents/skills/identity-extractor/SKILL.md",
   "skills": [
-    { "path": ".agents/skills/TODO-skill-name/SKILL.md", "role": "TODO the one job this skill owns" }
+    {
+      "path": ".agents/skills/identity-extractor/SKILL.md",
+      "role": "Extracts corporate identity data and Board of Directors URLs from a company website."
+    }
   ],
   "seed_prompt": "demo/seed-prompt.md",
-  "input": "demo/input/TODO-file",
-  "output": "demo/output/TODO-file",
+  "input": "demo/input/target.txt",
+  "output": "demo/output/ortec-identity.md",
   "evals": "demo/evals.md",
   "run_sheet": "DEMO.md"
 }

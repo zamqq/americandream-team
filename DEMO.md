@@ -4,41 +4,41 @@ The organizer presents this repository for you, in 2 minutes, without having see
 
 ## Say this — 20 seconds
 
-**Team:** TODO
+**Team:** american dream
 
-**Track:** TODO
+**Track:** custom
 
-**Who has the problem:** TODO one named user role at one kind of company
+**Who has the problem:** B2B Sales Development Representatives looking up prospective corporate accounts.
 
-**The job this skill does:** TODO one sentence
+**The job this skill does:** Extracts official corporate billing/legal entities and governance URLs from a company website.
 
-**Boundary — what it never does:** TODO
+**Boundary — what it never does:** Extracts executive names, emails, LinkedIn URLs, or any other personal data.
 
 ## Run this — 60 seconds
 
 1. Codex is open at the repository root.
 2. Paste [`demo/seed-prompt.md`](demo/seed-prompt.md).
-3. Watch for: TODO the one visible thing that proves it worked (a file written, a table printed, a decision with sources)
-4. If nothing visible after 60 seconds, open the fallback: [`demo/output/TODO`](demo/output/)
+3. Watch for: A Markdown Dossier and JSON payload detailing the company's legal name, fiscal code, registration code, and board pages.
+4. If nothing visible after 60 seconds, open the fallback: [`demo/output/ortec-identity.md`](demo/output/ortec-identity.md)
 
 ## Show this — 25 seconds
 
-**Result:** TODO what the output is and what a user does with it
+**Result:** A clean summary of the company's legal identity for CRM integration.
 
-**Evidence:** TODO where the sources, retrieval dates, and confidence are visible in the output
+**Evidence:** The output explicitly cites the official company website as the source and provides direct links to the board of directors page.
 
-**Fallback output was produced:** TODO date, time, and how
+**Fallback output was produced:** 2026-08-28 16:28, via Gemini.
 
 ## Evals — 10 seconds
 
 | Case | Result | Where |
 | --- | --- | --- |
-| Intended | TODO pass/fail in one clause | [`demo/evals.md`](demo/evals.md) |
-| Insufficient evidence | TODO | [`demo/evals.md`](demo/evals.md) |
-| Failure / exclusion | TODO | [`demo/evals.md`](demo/evals.md) |
+| Intended | Pass | [`demo/evals.md`](demo/evals.md) |
+| Insufficient evidence | Pass | [`demo/evals.md`](demo/evals.md) |
+| Failure / exclusion | Pass | [`demo/evals.md`](demo/evals.md) |
 
 ## Close — 5 seconds
 
-**Reusable on:** TODO what other inputs of the same kind this works on unchanged
+**Reusable on:** Any official company website with a legal/terms page or standard board of directors layout.
 
-**Material limitation:** TODO the honest one
+**Material limitation:** If the company does not publish its registry codes on its legal page, the agent relies on web search which can be slower.

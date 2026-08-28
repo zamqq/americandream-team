@@ -1,1 +1,1 @@
-$TODO-skill-name Use the input at demo/input/TODO-file and produce TODO the observable result named in DEMO.md.
+$identity-extractor Read the target URL from demo/input/target.txt, and extract the corporate identity data. Provide the output for both the global headquarters in the Netherlands, and their Romanian CEE branch, presenting them as Markdown Dossiers and JSON payloads.
